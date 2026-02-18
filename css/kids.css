@@ -1,0 +1,431 @@
+/* Kids (School 2) Specific Styles */
+
+/* Navbar Kids */
+.nav-kids {
+    background-color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-bottom: 5px solid var(--kids-primary);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--kids-primary);
+    gap: 15px;
+}
+
+.nav-logo img {
+    height: 60px;
+}
+
+.nav-brand {
+    font-family: 'Comic Neue', cursive;
+    /* Playful font needed here, handled via import in HTML or main CSS */
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    transition: color 0.3s;
+    font-size: 1rem;
+}
+
+.nav-links a:hover {
+    color: var(--kids-primary);
+}
+
+.nav-cta a {
+    padding: 10px 25px;
+    background: var(--kids-primary);
+    border-radius: 25px;
+    color: white !important;
+    box-shadow: 0 4px 0 #d63031;
+    transition: transform 0.1s;
+}
+
+.nav-cta a:hover {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #d63031;
+    color: white;
+}
+
+/* Footer Kids */
+.footer-kids {
+    background-color: #fff5f6;
+    color: #333;
+    padding: 4rem 2rem 1rem;
+    border-top: 10px solid var(--kids-accent);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-col h3 {
+    font-family: 'Comic Neue', cursive;
+    color: var(--kids-primary);
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-col ul li a {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: var(--kids-primary);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 2px dashed rgba(0, 0, 0, 0.1);
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Sections */
+section {
+    padding: 5rem 2rem;
+}
+
+.hero-section {
+    height: 85vh;
+    background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.7)), url('../assets/school2_img/play.jpeg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Fun Blobs */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 300px;
+    height: 300px;
+    background: var(--kids-accent);
+    border-radius: 50%;
+    z-index: -1;
+    opacity: 0.5;
+}
+
+.hero-content h1 {
+    font-family: 'Comic Neue', cursive;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    color: var(--kids-primary);
+    text-shadow: 2px 2px 0px var(--kids-accent);
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    color: #444;
+}
+
+.kids-features {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.kid-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border: 3px solid;
+    transition: transform 0.3s;
+    max-width: 300px;
+}
+
+.kid-card:nth-child(1) {
+    border-color: var(--kids-primary);
+}
+
+.kid-card:nth-child(2) {
+    border-color: var(--kids-accent);
+}
+
+.kid-card:nth-child(3) {
+    border-color: var(--kids-secondary);
+}
+
+.kid-card:hover {
+    transform: rotate(2deg) scale(1.05);
+}
+
+.kid-card h3 {
+    margin: 1rem 0;
+    font-family: 'Comic Neue', cursive;
+    font-size: 1.5rem;
+}
+
+/* Mobile Nav */
+.menu-toggle span {
+    background: var(--kids-primary);
+}
+
+@media (max-width: 1024px) {
+
+    /* Tablet: Hamburger Menu */
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: 60%;
+        max-width: 300px;
+        background: white;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transform: translateX(100%);
+        transition: transform 0.4s ease-in-out;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        border-left: 5px solid var(--kids-accent);
+    }
+
+    .nav-links.active {
+        transform: translateX(0);
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    /* Vision Grid Tablet */
+    .vision-grid {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        width: 80%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+        padding: 0 1rem;
+    }
+
+    .kids-features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Vision Section Mobile */
+    .vm-section h2 {
+        font-size: 2.2rem;
+    }
+
+    .vision-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .power-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .mission-box {
+        padding: 2rem 1.5rem;
+    }
+
+    .guiding-list {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 4rem 1.5rem;
+    }
+}
+
+/* Vision & Mission Section */
+.vm-section {
+    background: #fff;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.vm-section h2 {
+    font-family: 'Comic Neue', cursive;
+    font-size: 3rem;
+    color: var(--kids-primary);
+    margin-bottom: 2rem;
+}
+
+.vm-intro {
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.vision-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+}
+
+.power-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+    position: relative;
+    border-top: 5px solid;
+}
+
+.power-card:hover {
+    transform: translateY(-10px);
+}
+
+.power-card.shakthi {
+    border-color: var(--kids-primary);
+}
+
+.power-card.invation {
+    border-color: var(--kids-accent);
+}
+
+.power-card.siddhi {
+    border-color: var(--kids-secondary);
+}
+
+.power-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+
+.shakthi .power-icon {
+    background: var(--kids-primary);
+}
+
+.invation .power-icon {
+    background: var(--kids-accent);
+}
+
+.siddhi .power-icon {
+    background: var(--kids-secondary);
+}
+
+.power-card h3 {
+    font-family: 'Comic Neue', cursive;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.power-card p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+.mission-box {
+    background: #fdfdfd;
+    border: 3px dashed var(--kids-accent);
+    border-radius: 20px;
+    padding: 3rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.guiding-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    text-align: left;
+    margin-top: 2rem;
+    list-style: none;
+}
+
+.guiding-list li {
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.guiding-list li::before {
+    content: '⭐';
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+}

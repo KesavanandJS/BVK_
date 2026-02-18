@@ -1,0 +1,481 @@
+/* Global Variables */
+:root {
+    /* School 1 (BVK) Theme */
+    --bvk-primary: #0a192f;
+    --bvk-accent: #d4af37;
+    --bvk-text: #ffffff;
+
+    /* School 2 (Kids) Theme */
+    --kids-primary: #ff4757;
+    --kids-accent: #ffd32a;
+    --kids-secondary: #2ed573;
+    --kids-text: #ffffff;
+
+    /* Shared */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+    --transition-speed: 0.4s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    overflow-x: hidden;
+}
+
+/* Gateway Layout */
+.gateway-body {
+    background: #f4f4f4;
+    /* Light background for scrolling content */
+    overflow-y: auto;
+    /* Enable scrolling */
+}
+
+.gateway-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    /* Ensure it stays full height */
+    min-height: 100vh;
+}
+
+/* Founder Section */
+.founder-section {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.founder-image {
+    position: relative;
+    height: 100%;
+    min-height: 500px;
+    background: #0a192f;
+    /* Fallback navy */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.founder-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.founder-image:hover img {
+    transform: scale(1.03);
+}
+
+.founder-content {
+    padding: 3rem;
+    color: #333;
+}
+
+.founder-content h2 {
+    font-family: var(--font-heading);
+    color: var(--bvk-primary);
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.founder-content h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--bvk-accent);
+    margin-top: 10px;
+}
+
+.founder-text p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    color: #555;
+    font-size: 1.05rem;
+}
+
+.vision-list {
+    list-style: none;
+    margin: 2rem 0;
+}
+
+.vision-list li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 1rem;
+    font-weight: 500;
+    color: #222;
+}
+
+.vision-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--bvk-accent);
+    font-weight: bold;
+}
+
+.founder-quote {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #f9f9f9;
+    border-left: 4px solid var(--bvk-accent);
+    border-radius: 4px;
+    font-style: italic;
+    color: #444;
+}
+
+.quote-icon {
+    font-size: 2rem;
+    color: var(--bvk-accent);
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+
+/* Response for Founder Section */
+@media (max-width: 900px) {
+    .founder-section {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .founder-image {
+        min-height: 300px;
+    }
+}
+
+.split {
+    position: relative;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: width var(--transition-speed) ease-in-out;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.split.left {
+    background: linear-gradient(135deg, var(--bvk-primary), #112240);
+    color: var(--bvk-text);
+}
+
+.split.right {
+    background: linear-gradient(135deg, var(--kids-primary), var(--kids-accent));
+    color: var(--kids-text);
+}
+
+/* Hover Effects */
+.split:hover {
+    width: 60%;
+}
+
+.split:hover .split-content {
+    transform: scale(1.05);
+}
+
+.gateway-container:hover .split:not(:hover) {
+    width: 40%;
+    filter: brightness(0.7);
+}
+
+.split-content {
+    text-align: center;
+    z-index: 2;
+    padding: 2rem;
+    transition: transform var(--transition-speed);
+}
+
+.school-logo {
+    max-width: 150px;
+    margin-bottom: 2rem;
+    filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.3));
+}
+
+h2 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Buttons */
+.cta-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.primary-cta {
+    background: transparent;
+    border: 2px solid var(--bvk-accent);
+    color: var(--bvk-accent);
+}
+
+.primary-cta:hover {
+    background: var(--bvk-accent);
+    color: var(--bvk-primary);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+}
+
+.secondary-cta {
+    background: white;
+    color: var(--kids-primary);
+    border: 2px solid white;
+}
+
+.secondary-cta:hover {
+    background: var(--kids-accent);
+    color: var(--kids-primary);
+    border-color: var(--kids-accent);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+/* Center Divider */
+.center-divider {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    pointer-events: none;
+}
+
+.or-badge {
+    background: white;
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 0.9rem;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Loader */
+.loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0a192f;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--bvk-accent);
+    text-align: center;
+}
+
+.loader-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.fade-in-up {
+    opacity: 0;
+    /* Hidden by default */
+    animation-fill-mode: forwards;
+    /* Stays visible after animation */
+}
+
+.fade-in-up.visible {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.scale-in {
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+.scale-in.visible {
+    animation: scaleIn 0.8s ease-out forwards;
+}
+
+/* Stagger delays */
+.delay-100 {
+    animation-delay: 0.1s;
+}
+
+.delay-200 {
+    animation-delay: 0.2s;
+}
+
+.delay-300 {
+    animation-delay: 0.3s;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+
+    /* Tablet Portrait & Small Desktop */
+    .founder-section {
+        grid-template-columns: 1fr;
+        /* Stack visually on smaller screens */
+        gap: 3rem;
+        padding: 4rem 2rem;
+    }
+
+    .founder-image {
+        min-height: 400px;
+        order: -1;
+        /* Image on top */
+    }
+
+    .founder-content h2 {
+        font-size: 3rem;
+    }
+
+    h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Mobile Landscape & Tablets */
+    .gateway-container {
+        flex-direction: column;
+    }
+
+    .split {
+        width: 100% !important;
+        height: 50%;
+        transition: height var(--transition-speed) ease-in-out;
+    }
+
+    .gateway-container:hover .split:not(:hover) {
+        width: 100% !important;
+        height: 40%;
+    }
+
+    .split:hover {
+        height: 60%;
+    }
+
+    .split-content {
+        padding: 1.5rem;
+    }
+
+    .school-logo {
+        max-width: 100px;
+        margin-bottom: 1rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .tagline {
+        font-size: 0.9rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .cta-btn {
+        padding: 10px 24px;
+        font-size: 0.85rem;
+    }
+
+    /* Founder Section Mobile */
+    .founder-section {
+        padding: 3rem 1.5rem;
+    }
+
+    .founder-image {
+        min-height: 250px;
+    }
+
+    .founder-content {
+        padding: 0;
+        /* Remove extra padding on mobile */
+    }
+
+    .founder-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .founder-quote::before {
+        font-size: 3rem;
+        left: -5px;
+        top: -10px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    /* Small Mobile */
+    .school-logo {
+        max-width: 80px;
+    }
+
+    .founder-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .founder-text p {
+        font-size: 1rem;
+    }
+
+    .vision-list li {
+        font-size: 0.95rem;
+    }
+}

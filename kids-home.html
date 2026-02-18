@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharathi Kids Kshethralya | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kids.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar Container -->
+    <div id="navbar-root"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="scale-in">Where Learning is Fun!</h1>
+            <p class="scale-in delay-100">A safe, nurturing, and colorful environment for your little ones to grow and
+                explore.</p>
+            <div style="margin-top: 2rem;" class="scale-in delay-200">
+                <a href="#admissions" class="cta-btn"
+                    style="background: var(--kids-primary); color: white; padding: 15px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; box-shadow: 0 5px 0 #d63031;">Enroll
+                    Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="about" style="background-color: #fdfdfd;">
+        <div class="nav-container">
+            <h2 style="font-family: 'Comic Neue', cursive; font-size: 3rem; color: var(--kids-primary); text-align: center; margin-bottom: 1rem;"
+                class="fade-in-up">
+                Our Happy World</h2>
+            <p style="text-align: center; margin-bottom: 3rem; color: #666;" class="fade-in-up delay-100">Discover how
+                we make every day special.</p>
+
+            <div class="kids-features">
+                <div class="kid-card scale-in delay-100">
+                    <div style="font-size: 3rem;">🎨</div>
+                    <h3>Creative Arts</h3>
+                    <p>Painting, crafting, and expressing imagination freely.</p>
+                </div>
+                <div class="kid-card scale-in delay-200">
+                    <div style="font-size: 3rem;">🧩</div>
+                    <h3>Play & Learn</h3>
+                    <p>Educational toys and games that sharpen the mind.</p>
+                </div>
+                <div class="kid-card scale-in delay-300">
+                    <div style="font-size: 3rem;">🌳</div>
+                    <h3>Nature Walks</h3>
+                    <p>Connecting with nature through our green campus activities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision" class="vm-section">
+        <div class="nav-container">
+            <h2 class="fade-in-up">Vision & Mission</h2>
+            <p class="vm-intro fade-in-up delay-100">
+                The portals of Bharathi Vidhyaa Kendra vividly radiate its vision to enable young minds to think,
+                absorb, and respond to situations around them with equanimity, learning and growing with the ideals of a
+                purpose-driven life.
+            </p>
+
+            <div class="vision-grid">
+                <!-- SHAKTHI -->
+                <div class="power-card shakthi scale-in delay-100">
+                    <div class="power-icon">S</div>
+                    <h3>SHAKTHI</h3>
+                    <p>We uphold the belief in the transformative power of education as a transcending agent for our
+                        students, enhancing and reflecting the innate power within.</p>
+                </div>
+
+                <!-- INVATION -->
+                <div class="power-card invation scale-in delay-200">
+                    <div class="power-icon">I</div>
+                    <h3>INVATION</h3>
+                    <p>We recognise that innovation is a prerequisite for survival in the modern era and ensure that our
+                        students are inculcated with the value of curiosity.</p>
+                </div>
+
+                <!-- SIDDHI -->
+                <div class="power-card siddhi scale-in delay-300">
+                    <div class="power-icon">S</div>
+                    <h3>SIDDHI</h3>
+                    <p>We reinforce the quality of discipline and commitment for the young to adopt necessary measures
+                        to achieve their aspirations with a positive mental attitude.</p>
+                </div>
+            </div>
+
+            <div class="mission-box fade-in-up delay-200">
+                <h3
+                    style="font-family: 'Comic Neue', cursive; color: var(--kids-primary); font-size: 2rem; margin-bottom: 1rem;">
+                    Our Mission</h3>
+                <p style="font-size: 1.1rem; margin-bottom: 2rem;">To create and prepare young individuals to become
+                    lifelong learners and responsible citizens ready to meet the challenges of the future by changing
+                    the world to suit their needs.</p>
+
+                <h4
+                    style="text-align: left; font-family: 'Comic Neue', cursive; color: #333; margin-bottom: 1rem; padding-left: 10px;">
+                    Guiding Principles:</h4>
+                <ul class="guiding-list">
+                    <li>Ensure our pupils are safe and happy</li>
+                    <li>Expect respectful, kind and well-mannered conduct</li>
+                    <li>Uphold the highest standards in all aspects</li>
+                    <li>Provide ultimate learning environment and experiences</li>
+                    <li>Accommodate and retain expert teaching professionals</li>
+                    <li>Inculcate passion towards learning to pursue excellence</li>
+                    <li>Influence the community with optimism</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Container -->
+    <div id="footer-root"></div>
+
+    <script src="js/components.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/kids.js"></script>
+    <script>
+        // Inject Shared Components
+        document.addEventListener('DOMContentLoaded', () => {
+            injectComponents('kids');
+        });
+    </script>
+</body>
+
+</html>

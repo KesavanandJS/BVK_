@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharathi Vidhya Khendhra | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bvk.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar Container -->
+    <div id="navbar-root"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="fade-in-up">Excellence in Education</h1>
+            <p class="fade-in-up delay-100">Empowering minds, shaping futures. A legacy of academic brilliance and
+                holistic development.</p>
+            <div style="margin-top: 2rem;" class="fade-in-up delay-200">
+                <a href="#admissions" class="cta-btn primary-cta">Admissions Open</a>
+                <a href="#about" class="cta-btn secondary-cta"
+                    style="margin-left: 1rem; border-color:white; color: white;">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="nav-container">
+            <h2 style="font-family: var(--font-heading); font-size: 2.5rem; color: var(--bvk-primary); text-align: center; margin-bottom: 3rem;"
+                class="fade-in-up">
+                Why Choose BVK?</h2>
+
+            <div class="featured-grid">
+                <div class="feature-card fade-in-up delay-100">
+                    <h3>Academic Excellence</h3>
+                    <p>Consistently producing top-tier results with a curriculum designed for competitive success.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-200">
+                    <h3>Holistic Development</h3>
+                    <p>Focus on sports, arts, and leadership alongside core academics.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-300">
+                    <h3>State-of-the-Art Facility</h3>
+                    <p>Modern laboratories, digital libraries, and smart classrooms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Container -->
+    <div id="footer-root"></div>
+
+    <script src="js/components.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/bvk.js"></script>
+    <script>
+        // Inject Shared Components
+        document.addEventListener('DOMContentLoaded', () => {
+            injectComponents('bvk');
+        });
+    </script>
+</body>
+
+</html>
